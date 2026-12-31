@@ -1,4 +1,4 @@
-# Proje yönergeleri
+# Geliştirme kılavuzu
 
 Tasarım kaynağı [dorse-takip](docs/specs/2026-12-08-dorse-takip.md). Node.js 26 kullanın. Kurulum `npm ci`, tip denetimi `npm run typecheck`, test `npm test`. Ortak kural paketinde çalışma zamanı bağımlılığı ve sistem saati kullanımı yok. Geçiş beklentileri testteki bağımsız tablodan gelir.
 
@@ -41,11 +41,3 @@ Komut için 409 yanıtında kuyruğu veya siparişi yeniden okuyun. Eşleştirme
 - Android Aşama 3 doğrulaması için `DORSE_LOCAL_METRO_PORT=8091 npm run mobile:android` komutunu kullanın. Varsayılan portlar doluysa `DORSE_LOCAL_WEB_PORT` ve `DORSE_LOCAL_METRO_PORT` ile değiştirin. Expo Go’nun Android cihaz veya AVD’de kurulu olması gerekir.
 - `npm test` mobil kuyruk, komut tekrarı ve hata eşlemelerini de sınar. `npm run typecheck` Expo çalışma alanını da denetler.
 
-## İlerleme
-
-- [x] 1. Java ve şemaları yayıma hazırlama
-- [x] 2. İnce akış. Ortak kurallar, veritabanı, web siparişi, telefon eşleştirme ve API üzerinden Pres-Lazer → Kaynak akışı tamamlandı. Expo ekranları Android emülatöründe doğrulandı.
-- [x] 3. Tam üretim akışı, mobil rol geçişi, patron teslimi, takip kodu yenileme ve istasyon raporları.
-- [x] 4. Yerel demo sıfırlama, süre sonu temizliği ve Türkçe kurulum kılavuzu.
-- [x] 4. İki dakikalık senaryo 390 ve 1320 pikselde Playwright ile doğrulandı.
-- [ ] 5. Yayın: Supabase bulut projesi, Vercel önizleme, CAPTCHA, trailer-sitesi bağlantısı ve APK. Kullanıcı onayı bekliyor. Web ve telefon demo videoları ile ekran görüntüleri docs/demo içinde. Portfolyo kartları ali-ugur-portfolio reposunda add-dorse-projects dalında, yayın onayı bekliyor.

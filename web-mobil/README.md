@@ -45,4 +45,4 @@ Takip kodları yalnızca özet olarak saklanır. Demo açma, eşleştirme ve mü
 
 Marka, renk, istasyon etiketleri, pano sırası, hedef süreler ve dorse seçenekleri [atölye yapılandırmasında](packages/kurallar/atolye.config.ts) tanımlıdır. Üretim geçişleri ortak kural paketindedir. Gerçek kurulum kendi veritabanını ve ticari kullanıma uygun barındırmayı kullanır, demo girişi kapatılır. Planlanan sicil girişinde sunucu sicil numarasını önceden açılmış personel hesabıyla eşler, parolayı Supabase Auth doğrular.
 
-Test ve emülatör komutları için [yerel geliştirme kılavuzu](CLAUDE.md).
+Test ve emülatör komutları için [yerel geliştirme kılavuzu](GELISTIRME.md).
