@@ -38,4 +38,4 @@ Canlı adres için `NEXT_PUBLIC_SITE_URL` ortam değişkenini ayarlayın (canoni
 - Metinler sunucuda çevrilir (`makeT(lang)`), bu yüzden TR ve EN sayfalar arama motorlarına tam HTML olarak gider.
 - Teklif formu `mailto:` açar; gerçek gönderim için `components/QuoteForm.tsx` içindeki `submit` değiştirilir.
 
-Komutlar, kurallar ve yapı: [GELISTIRME.md](GELISTIRME.md).
+Durum ve yapılacaklar: `CLAUDE.md`.
