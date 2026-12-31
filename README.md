@@ -4,7 +4,9 @@
 
 Dorse (treyler) üreticileri için üç parçalı bir çalışma: üretim takip uygulaması, tanıtım sitesi şablonu ve aynı üretim akışının Java ile yazılmış tasarım desenleri çalışması. Marka, kişi ve iletişim bilgileri kurgusaldır.
 
-![Üretim panosu](web-mobil/docs/demo/screens/web-pano.webp)
+[![Dorse Sistemi tanıtım videosu](docs/tanitim.gif)](docs/dorse-tanitim.mp4)
+
+Tam videoyu izlemek için görsele tıkla: [dorse-tanitim.mp4](docs/dorse-tanitim.mp4) (42 saniye).
 
 ## Parçalar
 
@@ -51,12 +53,40 @@ cd java
 java -cp target/classes dorse.Uygulama
 ```
 
-## Görüntüler
+## Ekran görüntüleri
 
-![Tanıtım sitesi](tanitim-sitesi/docs/demo.gif)
+Görüntülerdeki marka, kişi ve veriler örnektir.
 
-- Takip uygulaması videoları: [web](web-mobil/docs/demo/web-demo.mp4) · [telefon](web-mobil/docs/demo/phone-demo.mp4)
-- [Takip uygulaması ekranları](web-mobil/docs/demo/screens) · [Java ekranları](java/docs/ekranlar) · [UML şemaları](java/docs/uml/odev4)
+### Tanıtım sitesi
+
+| | |
+| --- | --- |
+| **Ana sayfa**<br>![Ana sayfa](docs/ekran/site-ana.webp) | **Ürünler**<br>![Ürünler](docs/ekran/site-urunler.webp) |
+| **Ürün detayı**<br>![Ürün detayı](docs/ekran/site-urun.webp) | **Galeri**<br>![Galeri](docs/ekran/site-galeri.webp) |
+
+### Üretim takibi, web
+
+| | |
+| --- | --- |
+| **Üretim panosu**<br>![Üretim panosu](web-mobil/docs/demo/screens/web-pano.webp) | **Yeni sipariş**<br>![Yeni sipariş](web-mobil/docs/demo/screens/web-yeni-siparis.webp) |
+| **Gecikme ve detay**<br>![Gecikme ve detay](web-mobil/docs/demo/screens/web-detay-gecikme.webp) | **Müşteri takibi**<br>![Müşteri takibi](web-mobil/docs/demo/screens/web-musteri-takip.webp) |
+
+### Üretim takibi, telefon
+
+<p>
+  <img src="web-mobil/docs/demo/screens/mobil-is-listesi.webp" width="220" alt="İş listesi">
+  <img src="web-mobil/docs/demo/screens/mobil-is-suruyor.webp" width="220" alt="Süren iş">
+  <img src="web-mobil/docs/demo/screens/mobil-kontrol-listesi.webp" width="220" alt="Kontrol sonucu">
+  <img src="web-mobil/docs/demo/screens/mobil-hata-aciklamasi.webp" width="220" alt="Hata açıklaması">
+</p>
+
+### Java
+
+| | |
+| --- | --- |
+| **Patron ekranı**<br>![Patron ekranı](java/docs/ekranlar/g08_dorseler.png) | **Müşteri takibi**<br>![Müşteri takibi](java/docs/ekranlar/g11_musteri_takip.png) |
+
+Kayıtlar: [web demosu](web-mobil/docs/demo/web-demo.mp4) · [telefon demosu](web-mobil/docs/demo/phone-demo.mp4) · [UML şemaları](java/docs/uml/odev4)
 
 ## Geçmiş
 

@@ -4,7 +4,9 @@
 
 A three-part project for semi-trailer manufacturers ("dorse" is Turkish for semi-trailer): a production tracking app, a marketing site template, and a design patterns study of the same production flow in Java. Brands, people and contact details are fictional.
 
-![Production board](web-mobil/docs/demo/screens/web-pano.webp)
+[![Dorse Sistemi promo video](docs/tanitim.gif)](docs/dorse-tanitim.mp4)
+
+Click the image for the full video: [dorse-tanitim.mp4](docs/dorse-tanitim.mp4) (42 seconds, Turkish captions).
 
 ## Parts
 
@@ -51,12 +53,40 @@ cd java
 java -cp target/classes dorse.Uygulama
 ```
 
-## Media
+## Screenshots
 
-![Marketing site](tanitim-sitesi/docs/demo.gif)
+Brands, people and data in the images are samples.
 
-- Tracking app videos: [web](web-mobil/docs/demo/web-demo.mp4) · [phone](web-mobil/docs/demo/phone-demo.mp4)
-- [Tracking app screens](web-mobil/docs/demo/screens) · [Java screens](java/docs/ekranlar) · [UML diagrams](java/docs/uml/odev4)
+### Marketing site
+
+| | |
+| --- | --- |
+| **Home**<br>![Home](docs/ekran/site-ana.webp) | **Products**<br>![Products](docs/ekran/site-urunler.webp) |
+| **Product page**<br>![Product page](docs/ekran/site-urun.webp) | **Gallery**<br>![Gallery](docs/ekran/site-galeri.webp) |
+
+### Production tracking, web
+
+| | |
+| --- | --- |
+| **Production board**<br>![Production board](web-mobil/docs/demo/screens/web-pano.webp) | **New order**<br>![New order](web-mobil/docs/demo/screens/web-yeni-siparis.webp) |
+| **Order detail and delays**<br>![Order detail and delays](web-mobil/docs/demo/screens/web-detay-gecikme.webp) | **Customer tracking**<br>![Customer tracking](web-mobil/docs/demo/screens/web-musteri-takip.webp) |
+
+### Production tracking, phone
+
+<p>
+  <img src="web-mobil/docs/demo/screens/mobil-is-listesi.webp" width="220" alt="Job list">
+  <img src="web-mobil/docs/demo/screens/mobil-is-suruyor.webp" width="220" alt="Job in progress">
+  <img src="web-mobil/docs/demo/screens/mobil-kontrol-listesi.webp" width="220" alt="Inspection result">
+  <img src="web-mobil/docs/demo/screens/mobil-hata-aciklamasi.webp" width="220" alt="Defect note">
+</p>
+
+### Java
+
+| | |
+| --- | --- |
+| **Owner screen**<br>![Owner screen](java/docs/ekranlar/g08_dorseler.png) | **Customer tracking**<br>![Customer tracking](java/docs/ekranlar/g11_musteri_takip.png) |
+
+Recordings: [web demo](web-mobil/docs/demo/web-demo.mp4) · [phone demo](web-mobil/docs/demo/phone-demo.mp4) · [UML diagrams](java/docs/uml/odev4)
 
 ## History
 
