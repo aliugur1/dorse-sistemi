@@ -1,16 +1,25 @@
-name: Rules CI
-on: [push, pull_request]
+name: Web ve mobil CI
+on:
+  push:
+    paths: ['web-mobil/**', '.github/workflows/web-mobil.yml']
+  pull_request:
+    paths: ['web-mobil/**', '.github/workflows/web-mobil.yml']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web-mobil
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: '26'
           cache: npm
+          cache-dependency-path: web-mobil/package-lock.json
       - run: npm ci
       - name: Type-check rules, database, web, and mobile
         run: npm run typecheck
@@ -18,6 +27,9 @@ jobs:
       - run: npm run build
   database:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web-mobil
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
@@ -25,6 +37,7 @@ jobs:
         with:
           node-version: '26'
           cache: npm
+          cache-dependency-path: web-mobil/package-lock.json
       - run: npm ci
       - run: npx supabase db start
       - run: npx supabase migration up

@@ -13,7 +13,7 @@ Mobil ve API → packages/kurallar → sipariş ve üretim geçiş kuralları
 
 ## Yerel kurulum
 
-Node.js 26 ve çalışan Docker gerekir. Depo kökünde çalıştırın.
+Node.js 26 ve çalışan Docker gerekir. `web-mobil` klasöründe çalıştırın.
 
 ```sh
 npm ci
